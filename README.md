@@ -1,5 +1,5 @@
 # Fawad Ahmad
-**AI/ML Engineer in training — I build and deploy models, not just notebooks.**
+**AI/ML Engineer — I build and deploy models.**
 BS Artificial Intelligence, University of Haripur (2024–2028) · Open to AI/ML roles
 
 ---
@@ -85,7 +85,6 @@ BS Artificial Intelligence, University of Haripur (2024–2028) · Open to AI/ML
 ---
 
 ## Currently Learning
-- Transformers and attention (encoder/decoder, cross attention), then applied NLP with Hugging Face
 - Agentic AI: going deeper with LangChain, then LangGraph → MCP → AutoGen
 
 ---
